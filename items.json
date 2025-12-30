@@ -1,0 +1,10 @@
+[
+    {
+        "id": "1",
+        "name": "Example Item",
+        "count": 10,
+        "isAvailable": true,
+        "createdAt": "2025-10-24T12:00:00.000Z",
+        "tags": ["example", "test"]
+    }
+]
