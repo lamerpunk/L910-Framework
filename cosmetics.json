@@ -1,0 +1,10 @@
+[
+  {
+    "id": "1",
+    "name": "Lipstick Red",
+    "price": 500,
+    "isAvailable": true,
+    "addedAt": "2026-01-11T12:00:00.000Z",
+    "tags": ["makeup", "lips"]
+  }
+]
