@@ -1,0 +1,43 @@
+[
+  {
+    "id": "1",
+    "patternId": "1",
+    "language": "JavaScript",
+    "code": "class Singleton {\n  constructor() {\n    if (!Singleton.instance) {\n      Singleton.instance = this;\n    }\n    return Singleton.instance;\n  }\n}",
+    "linesCount": 10,
+    "isTested": true,
+    "createdAt": "2024-03-15T10:00:00Z",
+    "keywords": ["static", "instance"]
+  },
+  {
+    "id": "2",
+    "patternId": "2",
+    "language": "JavaScript",
+    "code": "class Observer {\n  constructor() {\n    this.observers = [];\n  }\n  subscribe(fn) {\n    this.observers.push(fn);\n  }\n  notify(data) {\n    this.observers.forEach(observer => observer(data));\n  }\n}",
+    "linesCount": 12,
+    "isTested": true,
+    "createdAt": "2024-03-16T10:00:00Z",
+    "keywords": ["subscribe", "notify", "event"]
+  },
+  {
+    "id": "3",
+    "patternId": "3",
+    "language": "Java",
+    "code": "interface Product {\n  void use();\n}\nclass ConcreteProduct implements Product {\n  public void use() { System.out.println(\"Using product\"); }\n}\nclass Factory {\n  public Product createProduct() { return new ConcreteProduct(); }\n}",
+    "linesCount": 8,
+    "isTested": true,
+    "createdAt": "2024-03-17T10:00:00Z",
+    "keywords": ["factory", "create", "interface"]
+  },
+  {
+    "id": "4",
+    "patternId": "1",
+    "language": "Python",
+    "code": "class Singleton:\n    _instance = None\n    def __new__(cls):\n        if cls._instance is None:\n            cls._instance = super().__new__(cls)\n        return cls._instance",
+    "linesCount": 7,
+    "isTested": true,
+    "createdAt": "2024-03-18T10:00:00Z",
+    "keywords": ["__new__", "instance", "metaclass"]
+  }
+]
+
